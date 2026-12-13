@@ -34,8 +34,6 @@ iplug_add_plugin(${PROJECT_NAME}
     ${PEDAL_SOURCES}
     resources/resource.h
     ../iPlug2/WDL/resample.cpp
-  RESOURCES
-    resources/fonts/Roboto-Regular.ttf
 )
 
 # Force C++20 for the VST3 target

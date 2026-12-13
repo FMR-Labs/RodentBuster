@@ -10,7 +10,6 @@
 
 #include <algorithm>
 
-// utiliser struct Parameters et RodentBusterDSP::SetParam pour ne pas dupliquer les infos ?
 RodentBuster::RodentBuster(const InstanceInfo& info) : iplug::Plugin(info, MakeConfig(RdBr_kNumParams, kNumPresets))
 {
   GetParam(RdBr_kGain)->InitDouble("Gain", 0.3, 0.1, 0.999, 0.001);
