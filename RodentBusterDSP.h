@@ -24,7 +24,6 @@ enum RdBr_EParams
 enum RdBr_EControlTags
 {
 	RdBr_kCtrlInputLED = 0,
-	RdBr_kCtrlOutputLED,
 	RdBr_kCtrlLED,
 	RdBr_kNumLeds
 };

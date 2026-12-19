@@ -2,6 +2,10 @@
 
 **Unleash the Rat.**
 
+<p align="center">
+  <img alt="Rodent Buster" title="Rodent Buster" src="docs/RodentBuster.png">
+</p>
+
 From gritty overdrive to raw, aggressive distortion, Rodent Buster captures the unmistakable character of the legendary ProCo RAT, with even more tonal flexibility.
 
 Three dedicated neural models bring three distinct input-filtering characters to life, while a second 3-position switch offers three neural-modeled output options: Bass, flat or Treble boost.
@@ -12,16 +16,16 @@ Classic RAT attitude, expanded tonal range, and six dedicated neural models work
 
 This plugin models a real analog pedal that we developed.
 
-Distributed as a free **Windows VST3** plugin by [FMR Labs](https://github.com/FMR-Labs). Built with **iPlug2**.
-
-<p align="center">
-  <img alt="Rodent Buster" title="Rodent Buster" src="docs/RodentBuster.png">
-</p>
-
-> **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.
+*All pedals and brand names are trademarks of their respective owners. They are used for identification purposes only; FMR Labs is not affiliated with, endorsed or sponsored by any of them.*
 
 ---
 
+Distributed as a free **Windows VST3 & CLAP and macOS VST3, CLAP & AU** plugin by [FMR Labs](https://github.com/FMR-Labs). Built with **iPlug2**.
+
+> [!WARNING]
+> The **macOS build is untested**: it has only been compiled (GitHub Actions), never run on a real Mac or in a DAW. It is a **universal build (Apple Silicon and Intel), macOS 13 or later**, and neither architecture has been run yet. **Beta testers wanted**: if you have a Mac, please report your results (macOS version, Mac type Intel or Apple Silicon, DAW) by opening an issue or writing to FMRLabsVST@gmail.com.
+
+---
 ## Features
 
 * 3 input filter and 3 boost, selectable with lever switchs
@@ -49,22 +53,13 @@ Host (any fs, 1-2 ch)
 
 | Indicator | Measured | Green | Orange | Red |
 |---|---|---|---|---|
-| Input LED | Level after PreGain | below -9 dB | below -3 dB | above |
+| Input LED | Input level | below -9 dB | below -3 dB | above |
 
 Input LED thresholds are relative to a 4.5 full scale.
 
----
+## Download
 
-## Installation (Windows)
-
-> Binaries will be published on the **[Releases](../../releases)** page. Until then, there is nothing to download.
-
-1. Download the latest `.zip` from the **[Releases](../../releases)** page. It contains the plugin, a `README_FMR_RodentBuster.txt` (installation, license, third-party notices) and the font license file.
-2. Extract the `.vst3` file.
-3. Copy it into your VST3 folder (usually `C:\Program Files\Common Files\VST3`).
-4. Rescan plugins in your DAW.
-
----
+Download the latest `.zip` for your system from the **[Releases](../../releases)** page.
 
 ## About this repository (source code notice)
 
@@ -94,11 +89,13 @@ cmake -B build -DIPLUG2_DIR=<path to iPlug2>
 cmake --build build --config Release
 ```
 
----
-
 ## License
 
 * **Source code in this repository** (iPlug2 UI and wrapper): [MIT License](LICENSE). The MIT license covers the code only. Fonts and images are not part of this repository and keep their own terms, see [THIRD_PARTY.md](THIRD_PARTY.md).
-* **Compiled binaries (`.vst3`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
+* **Compiled binaries (`.vst3`, `.clap`, `.component`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
 
 *VST is a trademark of Steinberg Media Technologies GmbH.*
+
+*Audio Unit is a trademark of Apple, Inc.*
+
+> **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.

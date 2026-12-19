@@ -188,8 +188,8 @@ END
 //
 
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION 0,0,1,0
-PRODUCTVERSION 0,0,1,0
+FILEVERSION 0,1,0,1
+PRODUCTVERSION 0,1,0,1
  FILEFLAGSMASK 0x3fL
 #ifdef _DEBUG
  FILEFLAGS 0x1L
@@ -204,13 +204,13 @@ BEGIN
     BEGIN
         BLOCK "040004e4"
         BEGIN
-            VALUE "FileVersion", "1.0.0"
-            VALUE "ProductVersion", "1.0.0"
+            VALUE "FileVersion", "1.0.1"
+            VALUE "ProductVersion", "1.0.1"
             VALUE "FileDescription", "Rodent Buster"
             VALUE "InternalName", "Rodent Buster"
             VALUE "ProductName", "Rodent Buster"
             VALUE "CompanyName", "FMR-Labs"
-            VALUE "LegalCopyright", "Copyright 2026 FMR"
+            VALUE "LegalCopyright", "Copyright 2026 FMR Labs"
             VALUE "LegalTrademarks", "VST is a trademark of Steinberg Media Technologies GmbH, Audio Unit is a trademark of Apple, Inc."
         END
     END

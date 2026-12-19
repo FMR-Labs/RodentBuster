@@ -1,12 +1,12 @@
 #define PLUG_NAME "Rodent Buster"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010000
-#define PLUG_VERSION_STR "1.0.0"
+#define PLUG_VERSION_HEX 0x00010001
+#define PLUG_VERSION_STR "1.0.1"
 #define PLUG_UNIQUE_ID 'RtBr'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
 #define PLUG_EMAIL_STR "FMRLabsVST@gmail.com"
-#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR"
+#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR Labs"
 #define PLUG_CLASS_NAME RodentBuster
 
 #define BUNDLE_NAME "Rodent Buster"
@@ -38,6 +38,11 @@
 #define AUV2_VIEW_CLASS_STR "RodentBuster_View"
 
 #define VST3_SUBCATEGORY "Fx|Distortion"
+
+#define CLAP_MANUAL_URL "https://github.com/FMR-Labs/RodentBuster"
+#define CLAP_SUPPORT_URL "https://github.com/FMR-Labs/RodentBuster"
+#define CLAP_DESCRIPTION "1 iconic guitar distortion pedals, inspired by ProCo Rat"
+#define CLAP_FEATURES "audio-effect", "distortion", "mono", "stereo"
 
 #define APP_NUM_CHANNELS 2
 #define APP_N_VECTOR_WAIT 0

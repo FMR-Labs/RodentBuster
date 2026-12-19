@@ -48,7 +48,6 @@ void RodentBusterGUI::Build(iplug::igraphics::IGraphics* pGraphics, float x, flo
 
 	pGraphics->AttachControl(new IBKnobControl(gainKnob, knobBitmap, slot + RdBr_kGain));
 	pGraphics->AttachControl(new IBKnobControl(toneKnob, knobBitmap, slot + RdBr_kTone));
-//	if( displayLed )	pGraphics->AttachControl(new ILEDControl(volumeLed, LedVerte), slot + RdBr_kCtrlOutputLED + kNumStartLED);
 	pGraphics->AttachControl(new IBKnobControl(volumeKnob, knobBitmap, slot + RdBr_kVolume));
 
 	pGraphics->AttachControl(new IBKnobControl(filterSwitch, switchBitmap, slot + RdBr_kFilter));

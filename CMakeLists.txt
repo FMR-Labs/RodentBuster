@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(RodentBuster VERSION 1.0.0)
+project(RodentBuster VERSION 1.0.1)
 
 # C++20
 set(CMAKE_CXX_STANDARD 20)
@@ -28,7 +28,7 @@ include(${CMAKE_CURRENT_SOURCE_DIR}/pedal.cmake)
 # To include AUv3: FORMATS ALL_AUV3
 # To select specific formats: FORMATS APP VST3 AU
 iplug_add_plugin(${PROJECT_NAME}
-  FORMATS VST3
+  FORMATS VST3 CLAP AU
   SOURCES
     RodentBuster.cpp
     ${PEDAL_SOURCES}
@@ -37,9 +37,10 @@ iplug_add_plugin(${PROJECT_NAME}
 )
 
 # Force C++20 for the VST3 target
-set_property(TARGET RodentBuster-vst3 PROPERTY CXX_STANDARD 20)
-set_property(TARGET RodentBuster-vst3 PROPERTY CXX_STANDARD_REQUIRED ON)
-
-target_sources(RodentBuster-vst3 PRIVATE
+foreach(fmt vst3 clap)
+  set_property(TARGET RodentBuster-${fmt} PROPERTY CXX_STANDARD 20)
+  set_property(TARGET RodentBuster-${fmt} PROPERTY CXX_STANDARD_REQUIRED ON)
+  target_sources(RodentBuster-${fmt} PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}/resources/main.rc"
-)
+  )
+endforeach()

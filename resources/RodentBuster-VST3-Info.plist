@@ -7,9 +7,9 @@
 	<key>CFBundleExecutable</key>
 	<string>RodentBuster</string>
 	<key>CFBundleGetInfoString</key>
-	<string>RodentBuster v1.0.0 Copyright 2026 FMR Labs</string>
+	<string>RodentBuster v1.0.1 Copyright 2026 FMR Labs</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.AcmeInc.vst3.RodentBuster</string>
+	<string>com.FMRLabs.vst3.RodentBuster</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
@@ -17,11 +17,11 @@
 	<key>CFBundlePackageType</key>
 	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0.0</string>
+	<string>1.0.1</string>
 	<key>CFBundleSignature</key>
 	<string>RtBr</string>
 	<key>CFBundleVersion</key>
-	<string>1.0.0</string>
+	<string>1.0.1</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
 	<key>LSMinimumSystemVersion</key>

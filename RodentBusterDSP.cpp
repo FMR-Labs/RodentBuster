@@ -14,7 +14,7 @@ using iplug::sample;
 
 namespace
 {
-  // Ordre = EParams du VST3 autonome (hors footswitch). Noms stables : ne jamais les renommer.
+  // Ordre = EParams du VST3 autonome. Noms stables : ne jamais les renommer.
   constexpr const char* kParamNames[] = { "gain", "tone", "volume", "filter", "boost",  "footsw"};
 
   // Valeurs initiales de RodentBuster.cpp, normalisées 0..1.
@@ -152,7 +152,6 @@ void RodentBusterDSP::levelColorLed(int led, float level, float fullScale, float
 void RodentBusterDSP::ProcessEngine(sample** inputs, sample** outputs, int nFrames, int nChans, const Parameters& params)
 {
   float inputPeak = 0.0f;
-  float outputPeak = 0.0f;
 
   mDrive->Request(params.filter);
 
@@ -170,16 +169,13 @@ void RodentBusterDSP::ProcessEngine(sample** inputs, sample** outputs, int nFram
       if( params.footSw == 1 )
 	  {
         SetLed(RdBr_kCtrlLED, LedRouge, 1.0f, 0);
-	    const float input = inputs[c][s];
+	    const float input = static_cast<float>(inputs[c][s]);
         inputPeak = std::max(inputPeak, std::fabs(input));
 	    levelColorLed(RdBr_kCtrlInputLED, inputPeak, 4.5f, moins9dB, moins3dB);
 
         const float outRat = mDrive->Process(c, std::clamp(input, -4.5f, 4.5f), currentGain);
         const float output = currentVolume * mBoost->Process(c, outRat, params.boost);
 	    
-        outputPeak = std::max(outputPeak, std::fabs(output));
-	    levelColorLed(RdBr_kCtrlOutputLED, outputPeak, 2.0f, moins9dB, moins3dB);
-
 	  	outputs[c][s] = output;
 	  }
       else
@@ -187,7 +183,6 @@ void RodentBusterDSP::ProcessEngine(sample** inputs, sample** outputs, int nFram
         outputs[c][s] = inputs[c][s];
         SetLed(RdBr_kCtrlLED, LedRouge, 0.0f, 0);
         SetLed(RdBr_kCtrlInputLED, LedVerte, 0.0f, 0);
-        SetLed(RdBr_kCtrlOutputLED, LedVerte, 0.0f, 0);
       }
     }
   }
