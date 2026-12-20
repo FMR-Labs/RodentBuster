@@ -26,6 +26,7 @@ Distributed as a free **Windows VST3 & CLAP and macOS VST3, CLAP & AU** plugin b
 > The **macOS build is untested**: it has only been compiled (GitHub Actions), never run on a real Mac or in a DAW. It is a **universal build (Apple Silicon and Intel), macOS 13 or later**, and neither architecture has been run yet. **Beta testers wanted**: if you have a Mac, please report your results (macOS version, Mac type Intel or Apple Silicon, DAW) by opening an issue or writing to FMRLabsVST@gmail.com.
 
 ---
+
 ## Features
 
 * 3 input filter and 3 boost, selectable with lever switchs
@@ -77,7 +78,7 @@ This repository contains the **iPlug2 wrapper and UI** of Neural Preamp: plugin 
 | `RodentBusterDSP.h / .cpp` | Plugin audio callback |
 | `RodentBusterGUI.h / .cpp` | Plugin UI |
 | `config.h` | iPlug2 plugin configuration (IDs, channels, UI size, resources) |
-| `CMakeLists.txt` | iPlug2 CMake project (VST3 target) |
+| `CMakeLists.txt` | iPlug2 CMake project (VST3, CLAP and AU targets) |
 | `resources/` | Windows resources (`main.rc`, `resource.h`); images are not included |
 
 ### Building the wrapper structure (reference only)
