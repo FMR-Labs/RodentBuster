@@ -10,7 +10,7 @@
 			<key>factoryFunction</key>
 			<string>RodentBuster_Factory</string>
 			<key>manufacturer</key>
-			<string>FMR Labs</string>
+			<string>FMRL</string>
 			<key>name</key>
 			<string>FMR Labs: RodentBuster</string>
 			<key>sandboxSafe</key>
@@ -20,17 +20,17 @@
 			<key>type</key>
 			<string>aufx</string>
 			<key>version</key>
-			<integer>65537</integer>
+			<integer>65538</integer>
 		</dict>
 	</array>
 	<key>AudioUnit Version</key>
-	<string>0x00010001</string>
+	<string>0x00010002</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleExecutable</key>
 	<string>RodentBuster</string>
 	<key>CFBundleGetInfoString</key>
-	<string>RodentBuster v1.0.1 Copyright 2026 FMR Labs</string>
+	<string>RodentBuster v1.0.2 Copyright 2026 FMR Labs</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.FMRLabs.audiounit.RodentBuster</string>
 	<key>CFBundleInfoDictionaryVersion</key>
@@ -40,11 +40,11 @@
 	<key>CFBundlePackageType</key>
 	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0.1</string>
+	<string>1.0.2</string>
 	<key>CFBundleSignature</key>
 	<string>RtBr</string>
 	<key>CFBundleVersion</key>
-	<string>1.0.1</string>
+	<string>1.0.2</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
 	<key>LSMinimumSystemVersion</key>

@@ -1,7 +1,7 @@
 #define PLUG_NAME "Rodent Buster"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010001
-#define PLUG_VERSION_STR "1.0.1"
+#define PLUG_VERSION_HEX 0x00010002
+#define PLUG_VERSION_STR "1.0.2"
 #define PLUG_UNIQUE_ID 'RtBr'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
@@ -9,8 +9,8 @@
 #define PLUG_COPYRIGHT_STR "Copyright 2026 FMR Labs"
 #define PLUG_CLASS_NAME RodentBuster
 
-#define BUNDLE_NAME "Rodent Buster"
-#define BUNDLE_MFR "FMR-Labs"
+#define BUNDLE_NAME "RodentBuster"
+#define BUNDLE_MFR "FMRLabs"
 #define BUNDLE_DOMAIN "com"
 
 #define SHARED_RESOURCES_SUBPATH "Rodent Buster"
